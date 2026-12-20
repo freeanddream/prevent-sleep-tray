@@ -1,0 +1,8 @@
+[Desktop Entry]
+Name=절전 모드 방지 (트레이)
+Comment=시스템 트레이에서 절전 방지 및 타이머를 제어합니다
+Exec=prevent-sleep-tray.py
+Icon=display-brightness-symbolic
+Terminal=false
+Type=Application
+Categories=Utility;
